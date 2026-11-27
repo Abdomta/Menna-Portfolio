@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Page Not Found | Menna Abdelsamie</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ma-portfolio-theme');
+        var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', saved || (dark ? 'dark' : 'light'));
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .not-found-wrap {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem var(--gutter);
+    }
+    .not-found-card {
+      max-width: 580px;
+      width: 100%;
+      padding: clamp(2rem, 5vw, 3.5rem);
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-elevated);
+    }
+    .not-found-code {
+      font-family: var(--font-serif);
+      font-size: clamp(3.5rem, 8vw, 5.5rem);
+      line-height: 1;
+      color: var(--accent-primary);
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="not-found-wrap">
+    <div class="not-found-card">
+      <span class="section-index">Drawing Sheet Missing</span>
+      <h1 class="not-found-code">404</h1>
+      <h2 class="section-title" style="margin-bottom: 1rem;">Page Not Found</h2>
+      <p class="about-body" style="margin-bottom: 2rem;">
+        The architectural sheet or route you requested does not exist or has been relocated. Return to the main portfolio index to browse selected projects and technical drawings.
+      </p>
+      <a href="index.html" class="btn btn-primary">Return to Portfolio</a>
+    </div>
+  </main>
+</body>
+</html>

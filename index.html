@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menna Abdelsamie | Junior Architect Portfolio</title>
+  <meta name="description" content="Explore the architectural portfolio of Menna Abdelsamie, featuring architectural design, BIM modeling, technical drawings, interior design, and 3D visualization." />
+  <meta name="author" content="Menna Abdelsamie" />
+  <meta name="theme-color" content="#F7F4EF" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Menna Abdelsamie | Junior Architect Portfolio" />
+  <meta property="og:description" content="Explore the architectural portfolio of Menna Abdelsamie, featuring architectural design, BIM modeling, technical drawings, interior design, and 3D visualization." />
+  <meta property="og:image" content="assets/images/project-aerial-day.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Prevent Theme Flash on Initial Load -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('ma-portfolio-theme');
+        var systemPrefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var activeTheme = savedTheme || (systemPrefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', activeTheme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Architectural Entrance Loader -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-frame">
+        <span class="loader-monogram">MA</span>
+      </div>
+      <div class="loader-rule"></div>
+      <span class="loader-caption">Architectural Portfolio</span>
+    </div>
+  </div>
+
+  <!-- Reading / Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Skip to Main Content for Keyboard / Screen Reader Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Editorial Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand-mark" aria-label="Menna Abdelsamie Home">
+        <span class="brand-monogram">MA</span>
+        <span class="brand-text">
+          <span class="brand-name">Menna Abdelsamie</span>
+          <span class="brand-sub">Junior Architect</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+        <div class="mobile-nav-footer">
+          <a href="#contact" class="btn btn-primary mobile-contact-cta">Contact Me</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Switch to dark mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-outline nav-cta">Contact Me</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =====================================================================
+         HERO SECTION
+    ====================================================================== -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="grid-12 hero-grid">
+          <div class="hero-editorial reveal">
+            <p class="eyebrow">Architectural Portfolio — Egypt</p>
+            <h1 class="hero-title">Menna Abdelsamie</h1>
+            <div class="hero-role-row">
+              <span class="hero-role">Junior Architect</span>
+              <span class="hero-divider" aria-hidden="true"></span>
+              <span class="hero-specialties">Architecture | BIM | Technical Drawings | 3D Visualization</span>
+            </div>
+            <p class="hero-intro">
+              Designing functional and visually engaging spaces through architectural thinking, technical precision, and thoughtful visualization.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" style="--reveal-delay: 140ms;">
+            <figure class="architectural-plate hero-plate">
+              <div class="plate-frame">
+                <img
+                  src="assets/images/project-aerial-day.jpg"
+                  alt="Featured architectural project daytime aerial view showcasing spatial organization and massing"
+                  width="1600"
+                  height="1067"
+                  fetchpriority="high"
+                />
+              </div>
+              <figcaption class="plate-caption">
+                <span class="caption-index">FIG. 01</span>
+                <span class="caption-label">Featured Architectural Study — Daytime Aerial Perspective</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="hero-scroll-cue">
+          <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+            <span class="scroll-text">Scroll to Explore</span>
+            <span class="scroll-line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ABOUT SECTION
+    ====================================================================== -->
+    <section id="about" class="section-block section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / Profile</span>
+          <h2 class="section-title">Architectural Practice &amp; Focus</h2>
+        </div>
+
+        <div class="grid-12 about-grid">
+          <div class="about-visual-col reveal">
+            <figure class="architectural-plate portrait-plate">
+              <div class="plate-frame">
+                <img
+                  src="assets/images/architect-portrait-placeholder.jpg"
+                  alt="Menna Abdelsamie architectural studio visual placeholder"
+                  width="1200"
+                  height="1500"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption class="plate-caption">
+                <span class="caption-index">ARCHITECT</span>
+                <span class="caption-label">Menna Abdelsamie — B.Sc. Architectural Engineering</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="about-content-col reveal" style="--reveal-delay: 120ms;">
+            <div class="about-lead-block">
+              <p class="about-lead">
+                My focus has been on architectural working drawings, production, and rendering for a variety of building types, including residential, industrial, commercial, and warehouse buildings.
+              </p>
+              <p class="about-body">
+                I have also developed expertise in interior and exterior design, utilizing 3D visualization tools to produce professional architectural presentations.
+              </p>
+              <p class="about-body">
+                I am passionate about creating functional and visually appealing spaces that meet client needs and industry standards.
+              </p>
+            </div>
+
+            <div class="about-meta-grid">
+              <div class="meta-item">
+                <span class="meta-label">Full Name</span>
+                <span class="meta-value">Menna Abdelsamie</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Discipline</span>
+                <span class="meta-value">Junior Architect</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Education</span>
+                <span class="meta-value">Bachelor's Degree in Architectural Engineering</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Institution &amp; Year</span>
+                <span class="meta-value">6th October University — 2023</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Egypt</span>
+              </div>
+            </div>
+
+            <div class="expertise-pillars">
+              <h3 class="pillars-heading">Core Areas of Focus</h3>
+              <ul class="pillars-list">
+                <li>Architectural Working Drawings &amp; Construction Documentation</li>
+                <li>BIM Modeling &amp; Multi-Disciplinary Coordination</li>
+                <li>Residential, Industrial, Commercial &amp; Warehouse Typologies</li>
+                <li>Interior &amp; Exterior 3D Architectural Visualization</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         EXPERIENCE & EDUCATION SECTION
+    ====================================================================== -->
+    <section id="experience" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 / Chronology</span>
+          <h2 class="section-title">Professional Experience</h2>
+        </div>
+
+        <div class="timeline-wrapper">
+          <!-- EXPERIENCE 01 -->
+          <article class="timeline-entry reveal">
+            <div class="timeline-meta">
+              <span class="timeline-number">01</span>
+              <time class="timeline-period">February 2025 – Present</time>
+            </div>
+            <div class="timeline-body">
+              <h3 class="timeline-company">NAGA Architecture</h3>
+              <ul class="timeline-responsibilities">
+                <li>Revit BIM modeling.</li>
+                <li>Developing architectural models from schematic to detailed stages.</li>
+                <li>Preparing execution drawings, sections, elevations, and construction details.</li>
+                <li>Coordinating with structural, MEP, and interior design teams.</li>
+                <li>Resolving coordination issues.</li>
+                <li>Working on residential and mixed-use projects.</li>
+                <li>Applying relevant Saudi Building Code requirements.</li>
+                <li>Reviewing architectural model quality.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- EXPERIENCE 02 -->
+          <article class="timeline-entry reveal">
+            <div class="timeline-meta">
+              <span class="timeline-number">02</span>
+              <time class="timeline-period">January 2024 – January 2025</time>
+            </div>
+            <div class="timeline-body">
+              <h3 class="timeline-company">Emcan Consultant</h3>
+              <ul class="timeline-responsibilities">
+                <li>Preparing architectural drawings using AutoCAD and Revit.</li>
+                <li>Working on industrial, administrative, and warehouse projects.</li>
+                <li>Preparing detailed design and execution drawing packages.</li>
+                <li>Coordinating with structural, mechanical, and electrical disciplines.</li>
+                <li>Producing 3D visualizations using 3ds Max and Lumion.</li>
+                <li>Preparing municipality drawings.</li>
+                <li>Integrating BIM workflows into architectural production.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- EXPERIENCE 03 -->
+          <article class="timeline-entry reveal">
+            <div class="timeline-meta">
+              <span class="timeline-number">03</span>
+              <time class="timeline-period">July 2023 – August 2023</time>
+            </div>
+            <div class="timeline-body">
+              <h3 class="timeline-company">TMG Madinty</h3>
+              <ul class="timeline-responsibilities">
+                <li>Technical architectural drawing.</li>
+                <li>Developing attention to architectural details.</li>
+                <li>Understanding construction documentation.</li>
+                <li>Collaboration and professional communication.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- EXPERIENCE 04 -->
+          <article class="timeline-entry reveal">
+            <div class="timeline-meta">
+              <span class="timeline-number">04</span>
+              <time class="timeline-period">July 2022 – August 2022</time>
+            </div>
+            <div class="timeline-body">
+              <h3 class="timeline-company">Arab Contractors</h3>
+              <ul class="timeline-responsibilities">
+                <li>Observing construction activities.</li>
+                <li>Understanding architectural implementation on site.</li>
+                <li>Developing practical problem-solving skills.</li>
+                <li>Gaining exposure to construction-related processes.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- EDUCATION & COURSES SUB-GRID -->
+        <div class="grid-12 credentials-grid">
+          <div class="credential-block reveal">
+            <span class="section-index">02.B / Academic Background</span>
+            <h3 class="credential-heading">Education</h3>
+            <div class="credential-card">
+              <span class="credential-year">2023</span>
+              <h4 class="credential-title">Bachelor's Degree in Architectural Engineering</h4>
+              <p class="credential-org">6th October University</p>
+            </div>
+          </div>
+
+          <div class="credential-block reveal" style="--reveal-delay: 120ms;">
+            <span class="section-index">02.C / Continuing Study</span>
+            <h3 class="credential-heading">Courses &amp; Professional Development</h3>
+            <ul class="courses-list">
+              <li class="course-item">
+                <span class="course-marker" aria-hidden="true"></span>
+                <span>Project Management Fundamentals</span>
+              </li>
+              <li class="course-item">
+                <span class="course-marker" aria-hidden="true"></span>
+                <span>Sustainable Architecture Basics</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         FEATURED PROJECTS SECTION
+    ====================================================================== -->
+    <section id="projects" class="section-block section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">03 / Selected Works</span>
+          <h2 class="section-title">Architectural &amp; Interior Portfolio</h2>
+          <p class="section-subtitle">
+            Curated architectural studies, technical documentation packages, and interior visualizations presented across spatial typologies.
+          </p>
+        </div>
+
+        <!-- ===============================================================
+             SPECIAL FEATURED PROJECT — THREE IMAGE GALLERY (EXACT ORDER)
+        ================================================================ -->
+        <article class="featured-monograph reveal" id="featuredProjectStudy">
+          <div class="monograph-header">
+            <div>
+              <span class="project-tag">Featured Architectural Monograph</span>
+              <h3 class="monograph-title">Architectural Complex — Spatial &amp; Lighting Study</h3>
+            </div>
+            <button
+              type="button"
+              class="btn btn-outline open-project-modal"
+              data-project-id="featured-complex"
+            >
+              View Project Details
+            </button>
+          </div>
+
+          <div class="grid-12 monograph-gallery-grid">
+            <!-- Primary Gallery Viewer -->
+            <div class="monograph-stage">
+              <div class="stage-image-wrap">
+                <img
+                  id="featuredMainImg"
+                  src="assets/images/project-aerial-day.jpg"
+                  alt="Daytime aerial view showing overall architectural massing, circulation paths, and landscape integration"
+                  width="1600"
+                  height="1067"
+                />
+                <button
+                  type="button"
+                  class="stage-expand-btn"
+                  id="featuredExpandBtn"
+                  aria-label="Open current image in fullscreen lightbox"
+                  title="Inspect fullscreen"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <polyline points="9 21 3 21 3 15"></polyline>
+                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="stage-toolbar">
+                <div class="stage-caption-box">
+                  <span class="stage-counter" id="featuredCounter">01 / 03</span>
+                  <span class="stage-caption-text" id="featuredCaption">
+                    Image 01 — Daytime Aerial View: Overall architectural massing and daytime site integration.
+                  </span>
+                </div>
+                <div class="stage-controls" role="group" aria-label="Featured gallery navigation">
+                  <button type="button" class="icon-btn" id="featuredPrevBtn" aria-label="Previous architectural view">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <line x1="19" y1="12" x2="5" y2="12"></line>
+                      <polyline points="12 19 5 12 12 5"></polyline>
+                    </svg>
+                  </button>
+                  <button type="button" class="icon-btn" id="featuredNextBtn" aria-label="Next architectural view">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Supporting Thumbnails & Narrative in Exact Order (01 -> 02 -> 03) -->
+            <div class="monograph-sidebar">
+              <p class="monograph-description">
+                A comprehensive three-perspective architectural presentation examining overall massing under natural daylight, exterior illumination dynamics at night, and the formal proportions of the main entrance approach.
+              </p>
+
+              <div class="monograph-thumbs" role="tablist" aria-label="Select architectural perspective">
+                <button
+                  type="button"
+                  class="thumb-card active"
+                  role="tab"
+                  aria-selected="true"
+                  data-gallery-index="0"
+                >
+                  <img
+                    src="assets/images/project-aerial-day.jpg"
+                    alt="Thumbnail 01: Daytime Aerial View"
+                    width="400"
+                    height="267"
+                  />
+                  <div class="thumb-meta">
+                    <span class="thumb-num">01</span>
+                    <span class="thumb-name">Daytime Aerial View</span>
+                  </div>
+                </button>
+
+                <button
+                  type="button"
+                  class="thumb-card"
+                  role="tab"
+                  aria-selected="false"
+                  data-gallery-index="1"
+                >
+                  <img
+                    src="assets/images/project-aerial-night.jpg"
+                    alt="Thumbnail 02: Nighttime Aerial View"
+                    width="400"
+                    height="267"
+                    loading="lazy"
+                  />
+                  <div class="thumb-meta">
+                    <span class="thumb-num">02</span>
+                    <span class="thumb-name">Nighttime Aerial View</span>
+                  </div>
+                </button>
+
+                <button
+                  type="button"
+                  class="thumb-card"
+                  role="tab"
+                  aria-selected="false"
+                  data-gallery-index="2"
+                >
+                  <img
+                    src="assets/images/project-main-entrance.jpg"
+                    alt="Thumbnail 03: Main Entrance"
+                    width="400"
+                    height="267"
+                    loading="lazy"
+                  />
+                  <div class="thumb-meta">
+                    <span class="thumb-num">03</span>
+                    <span class="thumb-name">Main Entrance</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Category Filter Bar -->
+        <div class="project-filters reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Works</button>
+          <button type="button" class="filter-btn" data-filter="interior" role="tab" aria-selected="false">Interior Design</button>
+          <button type="button" class="filter-btn" data-filter="architecture" role="tab" aria-selected="false">Architecture &amp; Master Planning</button>
+          <button type="button" class="filter-btn" data-filter="technical" role="tab" aria-selected="false">Technical Drawings</button>
+        </div>
+
+        <!-- Asymmetric Editorial Project Showcase -->
+        <div class="editorial-projects-grid" id="projectsGrid">
+          <!-- 1. Industrial Interior Design -->
+          <article class="project-entry span-7 reveal" data-category="interior">
+            <div class="project-media">
+              <img
+                src="assets/images/project-industrial-interior.jpg"
+                alt="Industrial interior design visualization highlighting raw textures, lighting, and furniture layout"
+                width="1600"
+                height="1067"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-info">
+              <span class="project-category">Industrial Interior Design</span>
+              <h3 class="project-title">Industrial Interior Design</h3>
+              <p class="project-summary">
+                Interior spatial composition balancing raw structural textures, warm accent lighting, and functional furniture zoning accompanied by a detailed floor plan.
+              </p>
+              <button type="button" class="btn-link open-project-modal" data-project-id="industrial-interior">
+                View Project Details <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. Modern Interior Design -->
+          <article class="project-entry span-5 reveal" style="--reveal-delay: 100ms;" data-category="interior">
+            <div class="project-media">
+              <img
+                src="assets/images/project-modern-living.jpg"
+                alt="Modern living room and bedroom interior visualization with contemporary materials and lighting"
+                width="1600"
+                height="1067"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-info">
+              <span class="project-category">Modern Interior Design</span>
+              <h3 class="project-title">Modern Interior Design</h3>
+              <p class="project-summary">
+                Contemporary living room and bedroom visualizations emphasizing clean joinery, layered ambient lighting, and cohesive spatial planning.
+              </p>
+              <button type="button" class="btn-link open-project-modal" data-project-id="modern-interior">
+                View Project Details <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 3. Modern Classic Interior Design -->
+          <article class="project-entry span-5 reveal" data-category="interior">
+            <div class="project-media">
+              <img
+                src="assets/images/project-modern-classic.jpg"
+                alt="Modern classic dining room visualization with refined wall moldings and warm material palette"
+                width="1600"
+                height="1067"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-info">
+              <span class="project-category">Modern Classic Interior Design</span>
+              <h3 class="project-title">Modern Classic Interior Design</h3>
+              <p class="project-summary">
+                Dining room visualization combining classical wall proportions and subtle decorative moldings with restrained contemporary furnishings.
+              </p>
+              <button type="button" class="btn-link open-project-modal" data-project-id="modern-classic">
+                View Project Details <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 4. Residential Interior Design (Kitchen & Bathroom) -->
+          <article class="project-entry span-7 reveal" style="--reveal-delay: 100ms;" data-category="interior">
+            <div class="project-media">
+              <img
+                src="assets/images/project-residential-kitchen-bath.jpg"
+                alt="Residential kitchen and bathroom interior visualization showcasing stone finishes and spatial ergonomics"
+                width="1600"
+                height="1067"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-info">
+              <span class="project-category">Residential Interior Design</span>
+              <h3 class="project-title">Residential Interior Design</h3>
+              <p class="project-summary">
+                Kitchen and bathroom visualizations focused on ergonomic layout efficiency, tactile stone surfaces, moisture-resistant finishes, and integrated lighting.
+              </p>
+              <button type="button" class="btn-link open-project-modal" data-project-id="residential-interior">
+                View Project Details <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 5. Architectural Technical Drawings -->
+          <article class="project-entry span-6 reveal" data-category="technical">
+            <div class="project-media">
+              <img
+                src="assets/images/project-technical-drawings.jpg"
+                alt="Architectural working drawings showing building plans, elevations, and construction section details"
+                width="1600"
+                height="1067"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-info">
+              <span class="project-category">Architectural Technical Drawings</span>
+              <h3 class="project-title">Architectural Technical Drawings</h3>
+              <p class="project-summary">
+                Execution-grade architectural plans, building elevations, wall sections, and construction details drafted with CAD and BIM precision.
+              </p>
+              <button type="button" class="btn-link open-project-modal" data-project-id="technical-drawings">
+                View Project Details <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 6. Ministry of Information Building -->
+          <article class="project-entry span-6 reveal" style="--reveal-delay: 100ms;" data-category="architecture">
+            <div class="project-media">
+              <img
+                src="assets/images/project-ministry-information.jpg"
+                alt="Ministry of Information Building architectural presentation board and facade elevation"
+                width="1600"
+                height="1067"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-info">
+              <span class="project-category">Ministry of Information Building</span>
+              <h3 class="project-title">Ministry of Information Building</h3>
+              <p class="project-summary">
+                Institutional architectural presentation board illustrating civic facade articulation, spatial hierarchy, and technical documentation.
+              </p>
+              <button type="button" class="btn-link open-project-modal" data-project-id="ministry-information">
+                View Project Details <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 7. Marine Science Research Center -->
+          <article class="project-entry span-7 reveal" data-category="architecture">
+            <div class="project-media">
+              <img
+                src="assets/images/project-marine-research.jpg"
+                alt="Marine Science Research Center architectural presentation board and coastal visualization"
+                width="1600"
+                height="1067"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-info">
+              <span class="project-category">Marine Science Research Center</span>
+              <h3 class="project-title">Marine Science Research Center</h3>
+              <p class="project-summary">
+                Specialized research facility presentation integrating environmental orientation, laboratory zoning, and coastal architectural visualization.
+              </p>
+              <button type="button" class="btn-link open-project-modal" data-project-id="marine-research">
+                View Project Details <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 8. Urban Planning and Master Planning -->
+          <article class="project-entry span-5 reveal" style="--reveal-delay: 100ms;" data-category="architecture">
+            <div class="project-media">
+              <img
+                src="assets/images/project-urban-masterplan.jpg"
+                alt="Urban planning and master planning site layout showing circulation networks and open spaces"
+                width="1600"
+                height="1067"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-info">
+              <span class="project-category">Urban Planning and Master Planning</span>
+              <h3 class="project-title">Urban Planning and Master Planning</h3>
+              <p class="project-summary">
+                Master planning study organizing vehicular and pedestrian circulation, land-use zoning, and public open space connectivity.
+              </p>
+              <button type="button" class="btn-link open-project-modal" data-project-id="urban-masterplan">
+                View Project Details <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SKILLS & TECHNICAL EXPERTISE SECTION
+    ====================================================================== -->
+    <section id="skills" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">04 / Capabilities</span>
+          <h2 class="section-title">Skills &amp; Technical Expertise</h2>
+        </div>
+
+        <div class="grid-12 skills-grid">
+          <!-- Column 1: Architectural Design -->
+          <div class="skill-column reveal">
+            <div class="skill-col-header">
+              <span class="skill-col-num">I</span>
+              <h3 class="skill-col-title">Architectural Design</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Architectural Form Analysis</li>
+              <li>Interior Design</li>
+              <li>Exterior Design</li>
+              <li>Building Design</li>
+              <li>Technical Architectural Drawings</li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Software and Visualization -->
+          <div class="skill-column reveal" style="--reveal-delay: 100ms;">
+            <div class="skill-col-header">
+              <span class="skill-col-num">II</span>
+              <h3 class="skill-col-title">Software and Visualization</h3>
+            </div>
+            <ul class="skill-list">
+              <li>Autodesk Revit</li>
+              <li>AutoCAD</li>
+              <li>Lumion</li>
+              <li>3ds Max</li>
+              <li>Photoshop</li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Professional Expertise -->
+          <div class="skill-column reveal" style="--reveal-delay: 200ms;">
+            <div class="skill-col-header">
+              <span class="skill-col-num">III</span>
+              <h3 class="skill-col-title">Professional Expertise</h3>
+            </div>
+            <ul class="skill-list">
+              <li>3D Rendering</li>
+              <li>BIM Modeling</li>
+              <li>BIM Coordination</li>
+              <li>Construction Documentation</li>
+              <li>Architectural Visualization</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         CONTACT SECTION
+    ====================================================================== -->
+    <section id="contact" class="section-block section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">05 / Inquiries</span>
+          <h2 class="section-title">Initiate a Conversation</h2>
+        </div>
+
+        <div class="grid-12 contact-grid">
+          <div class="contact-details-col reveal">
+            <p class="contact-invitation">
+              Available for architectural roles, BIM coordination collaborations, working drawing packages, and interior or exterior 3D visualization inquiries.
+            </p>
+
+            <div class="contact-channels">
+              <div class="channel-row">
+                <span class="channel-label">Architect</span>
+                <span class="channel-value">Menna Abdelsamie</span>
+              </div>
+              <div class="channel-row">
+                <span class="channel-label">Email</span>
+                <a href="mailto:mennatawfeek2001@gmail.com" class="channel-link">mennatawfeek2001@gmail.com</a>
+              </div>
+              <div class="channel-row">
+                <span class="channel-label">Phone</span>
+                <a href="tel:+201008934030" class="channel-link">+20 100 893 4030</a>
+              </div>
+              <div class="channel-row">
+                <span class="channel-label">LinkedIn</span>
+                <a href="http://linkedin.com/in/menna-abdelsmie" target="_blank" rel="noopener noreferrer" class="channel-link">
+                  linkedin.com/in/menna-abdelsmie
+                </a>
+              </div>
+              <div class="channel-row">
+                <span class="channel-label">Location</span>
+                <span class="channel-value">Egypt</span>
+              </div>
+            </div>
+
+            <div class="contact-direct-actions">
+              <a href="mailto:mennatawfeek2001@gmail.com" class="btn btn-primary">Send Direct Email</a>
+              <a href="http://linkedin.com/in/menna-abdelsmie" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                LinkedIn Profile
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-col reveal" style="--reveal-delay: 120ms;">
+            <form class="editorial-form" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="contactName" class="form-label">Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="name"
+                  class="form-input"
+                  placeholder="Your full name"
+                  required
+                  autocomplete="name"
+                />
+                <span class="form-error" id="nameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail" class="form-label">Email <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  class="form-input"
+                  placeholder="name@company.com"
+                  required
+                  autocomplete="email"
+                />
+                <span class="form-error" id="emailError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject" class="form-label">Subject <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="contactSubject"
+                  name="subject"
+                  class="form-input"
+                  placeholder="Project collaboration, BIM inquiry, or opportunity"
+                  required
+                />
+                <span class="form-error" id="subjectError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage" class="form-label">Message <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  class="form-textarea"
+                  rows="5"
+                  placeholder="Share brief details regarding your inquiry..."
+                  required
+                ></textarea>
+                <span class="form-error" id="messageError" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary form-submit-btn">Validate &amp; Prepare Message</button>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-identity">
+          <span class="footer-name">Menna Abdelsamie</span>
+          <span class="footer-role">Junior Architect</span>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-links">
+          <a href="mailto:mennatawfeek2001@gmail.com">mennatawfeek2001@gmail.com</a>
+          <a href="http://linkedin.com/in/menna-abdelsmie" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; <span id="currentYear">2026</span> Menna Abdelsamie. All rights reserved.</p>
+        <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top of page">
+          <span>Back to Top</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <div
+    class="modal-backdrop"
+    id="projectModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalProjectTitle"
+    hidden
+  >
+    <div class="modal-dialog">
+      <div class="modal-topbar">
+        <span class="modal-category-badge" id="modalProjectCategory">Category</span>
+        <div class="modal-topbar-actions">
+          <button type="button" class="icon-btn" id="modalPrintBtn" aria-label="Print project sheet" title="Print project sheet">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn" id="modalFullscreenBtn" aria-label="View image fullscreen" title="Fullscreen viewer">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <polyline points="9 21 3 21 3 15"></polyline>
+              <line x1="21" y1="3" x2="14" y2="10"></line>
+              <line x1="3" y1="21" x2="10" y2="14"></line>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn modal-close-btn" id="modalCloseBtn" aria-label="Close project details">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-viewer">
+          <div class="modal-image-frame">
+            <img id="modalMainImg" src="" alt="" />
+          </div>
+          <div class="modal-viewer-bar">
+            <span class="modal-img-caption" id="modalImgCaption"></span>
+            <div class="modal-nav-group" id="modalNavGroup">
+              <span class="modal-counter" id="modalCounter">01 / 01</span>
+              <button type="button" class="icon-btn" id="modalPrevBtn" aria-label="Previous project image">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <line x1="19" y1="12" x2="5" y2="12"></line>
+                  <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+              </button>
+              <button type="button" class="icon-btn" id="modalNextBtn" aria-label="Next project image">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="modal-thumbs" id="modalThumbs"></div>
+        </div>
+
+        <div class="modal-details">
+          <h3 class="modal-title" id="modalProjectTitle">Project Title</h3>
+          <p class="modal-description" id="modalProjectDescription"></p>
+
+          <div class="modal-highlights-box">
+            <h4 class="modal-subhead">Presentation Scope</h4>
+            <ul class="modal-highlights" id="modalProjectHighlights"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div
+    class="lightbox-overlay"
+    id="lightboxOverlay"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Fullscreen architectural image viewer"
+    hidden
+  >
+    <div class="lightbox-topbar">
+      <span class="lightbox-counter" id="lightboxCounter">01 / 01</span>
+      <span class="lightbox-title" id="lightboxTitle">Architectural View</span>
+      <button type="button" class="lightbox-close" id="lightboxCloseBtn" aria-label="Close fullscreen viewer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="lightbox-stage" id="lightboxStage">
+      <button type="button" class="lightbox-arrow prev" id="lightboxPrevBtn" aria-label="Previous fullscreen image">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+
+      <figure class="lightbox-figure">
+        <img id="lightboxImg" src="" alt="" />
+        <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+      </figure>
+
+      <button type="button" class="lightbox-arrow next" id="lightboxNextBtn" aria-label="Next fullscreen image">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+<!-- with open("portfolio/index.html", "w", encoding="utf-8") as f:
+    f.write(index_html)
+print("index.html written.") -->
